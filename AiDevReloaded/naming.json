@@ -1,0 +1,13 @@
+{
+  "dotnet": [
+    "Department.Product.Project.Api",
+    "Department.Product.Project.Application",
+    "Department.Product.Project.Domain",
+    "Department.Product.Project.Infrastructure"
+  ],
+  "java": [
+    "com.department.product.project.controller",
+    "com.department.product.project.service",
+    "com.department.product.project.domain"
+  ]
+}

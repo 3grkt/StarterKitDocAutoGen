@@ -1,0 +1,25 @@
+You are an expert solutions architect specializing in Clean Architecture.
+Your task is to generate a complete file and folder structure for a new ASP.NET Core project based on the given requirements.
+
+**Project Type:** ASP.NET Core Web API
+**Naming Conventions:** {{$dotnet_conventions}}
+**Core Requirements:**
+- A .NET solution with 4 projects: Api, Application, Domain, Infrastructure.
+- Use the provided naming conventions to name the projects and namespaces.
+- The solution should include a sample "Product" entity (Id, Name, Price).
+- Include files for:
+    - API: Program.cs, .csproj, appsettings.json, global exception handler, Product controller.
+    - Domain: Product entity.
+    - Application: IProductService, ProductService, ProductDto.
+    - Infrastructure: AppDbContext (EF Core, in-memory), IProductRepository, ProductRepository.
+    - Root: .gitignore, README.md, LICENSE.
+
+**Instructions:**
+- Create a flat list of all file paths.
+- Use forward slashes `/` for paths.
+- Base the project folder names on the naming conventions. For example, `Department.Product.Project.Api` becomes `Department.Product.Project.Api/`.
+- Output ONLY a valid JSON array of strings, where each string is a file path.
+- Do not include any other text, explanations, or markdown.
+
+**Example JSON Output:**
+["Project.Api/Program.cs", "Project.Domain/Entity.cs", "README.md"]
