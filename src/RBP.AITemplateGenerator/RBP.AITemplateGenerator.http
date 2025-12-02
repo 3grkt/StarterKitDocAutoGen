@@ -1,0 +1,12 @@
+@RBP.AITemplateGenerator_HostAddress = http://localhost:5016
+
+POST {{RBP.AITemplateGenerator_HostAddress}}/generate
+Content-Type: application/json
+
+{
+  "projectName": "MyAwesomeProject",
+  "additionalRequirements": [
+    "Use MediatR",
+    "Use Minimal APIs"
+  ]
+}
