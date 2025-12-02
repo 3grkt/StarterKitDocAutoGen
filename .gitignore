@@ -1,0 +1,38 @@
+# .NET Core build output
+[Bb]in/
+[Oo]bj/
+
+# Test results
+[Tt]est[Rr]esult*/
+[Tt]est[Rr]esults/
+
+# Rider files
+.idea/
+*.sln.DotSettings.user
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+build/
+bld/
+[Bb]uild/
+
+# Visual Studio temp files
+.vs/
+
+# Misc
+*.zip
+*.tar.gz
+*.nupkg
+*.nuget.props
+*.nuget.targets
+project.lock.json
+project.assets.json
